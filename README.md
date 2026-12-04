@@ -2,6 +2,8 @@
 
 # sound-to-light-alert
 
+[![ci](https://github.com/andrew-myers-collab/sound-to-light-alert/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/sound-to-light-alert/actions/workflows/ci.yml)
+
 ## Problem
 
 A deaf or hard-of-hearing person can miss the doorbell, or a baby who cries in the next room. `soundlight` listens for a doorbell that it has learned and for the repeated pitched bursts of a baby cry. It then flashes a light, with a different pattern for each sound. It stores no audio. The PC package is pure Python 3 (standard library only). The firmware is CircuitPython 9 and reuses the same core files.
